@@ -1,5 +1,5 @@
 # NYC Motor Vehicle Collision Injury Prediction
-Author: Your Name  
+Author: Tulay Torun 
 Date: 2026-01-02  
 GitHub: https://github.com/TorunT/nyc-collisions-injury-prediction
 
