@@ -47,3 +47,7 @@ The scripts report precision, recall, F1 and ROC AUC. No numerical performance c
 - Temporal holdout evaluation and comparison against additional baselines.
 - Explicit missing-label handling and feature availability checks.
 - Reproducible dependency versions and automated tests.
+
+## Reproducibility details
+
+Both stratified splits use random seed 42 and a 20% holdout. Numeric imputation uses the median; categorical imputation uses the most frequent value.
